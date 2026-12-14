@@ -132,7 +132,6 @@ The `netlify.toml` file handles this configuration automatically.
 - **Email:** [habiyaadolphe19@gmail.com](mailto:habiyaadolphe19@gmail.com)
 - **LinkedIn:** [Habiyaremye Adolphe](https://www.linkedin.com/in/habiyaremye-adolphe-1968792aa/)
 - **GitHub:** [@mugisha19](https://github.com/mugisha19)
-- **X/Twitter:** [@habiya_adolphe](https://x.com/habiya_adolphe)
 
 ---
 

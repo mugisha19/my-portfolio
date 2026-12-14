@@ -20,7 +20,12 @@ export const caseStudies = [
     result:
       "Secured 60+ REST endpoints with two-factor login and six access roles, and checked the system with 37 automated tests and a 181-case acceptance plan.",
     stack: ["Angular", "React", "TypeScript", "Spring Boot", "PostgreSQL", "Redis"],
-    images: [],
+    images: [
+      { src: "/projects/gasabo-dashboard.jpg", alt: "Dashboard with totals for meetings, decisions, actions and overdue items, and charts of their status", caption: "Dashboard: totals first, then status" },
+      { src: "/projects/gasabo-meetings.jpg", alt: "Meetings list with status tabs, search, date filters and status badges on each meeting", caption: "Meetings: status tabs, filters and badges" },
+      { src: "/projects/gasabo-actions.jpg", alt: "Actions list with alerts for overdue actions and actions waiting for verification", caption: "Actions: what needs attention comes first" },
+    ],
+    note: "Screens show test data.",
   },
   {
     id: "rra",
@@ -48,16 +53,19 @@ export const caseStudies = [
     kind: "E-commerce website",
     role: "Web developer, design to launch",
     summary:
-      "A website for a shop that sells mobile accessories and repairs phones, with product listings, contact forms and order requests.",
+      "An online shop for mobile accessories and phone repairs, with product categories, a cart and order tracking.",
     challenge:
-      "The business had no website. Customers needed a simple way to see products and ask for an order or a repair.",
+      "The shop sells products and repairs phones. Customers come for one or the other, so both need to be easy to find.",
     decisions: [
-      "Product listings lead to one clear next step: send a request or contact the shop.",
-      "Order requests and contact forms let customers reach the shop from the website.",
+      "Repair services and order tracking have their own buttons beside the search box.",
+      "Product categories are in the main menu, so browsing does not depend on search.",
+      "The shop's phone number stays visible in the header for customers who prefer to call.",
     ],
     result: "Designed, built and launched the site, then kept it updated on a Linux server.",
     stack: [],
-    images: [],
+    images: [
+      { src: "/projects/cellfix.jpg", alt: "Cellfix home page with search, repair services and order tracking buttons, product categories and a promotion banner", caption: "Home page: search, repairs and order tracking together" },
+    ],
     liveUrl: "https://cellfix.rw",
   },
 ];
@@ -123,7 +131,7 @@ export const jobs = [
 ];
 
 export const skillGroups = [
-  { title: "Interface", items: ["User flows and page layout", "Dashboards and portals", "Responsive design", "Accessibility (WCAG 2.1 AA)", "Multilingual interfaces"] },
+  { title: "Interface", items: ["Wireframes and prototypes (Figma)", "User flows and page layout", "Usability testing", "Dashboards and portals", "Responsive design", "Accessibility (WCAG 2.1 AA)", "Multilingual interfaces"] },
   { title: "Frontend", items: ["React", "Angular", "Next.js", "TypeScript", "JavaScript", "HTML/CSS", "Tailwind CSS"] },
   { title: "Backend", items: ["Java / Spring Boot", "Node.js", "C# / ASP.NET Core", "Python / FastAPI", "REST APIs"] },
   { title: "Data", items: ["PostgreSQL", "MySQL", "SQL Server", "Oracle", "Redis", "Tableau"] },

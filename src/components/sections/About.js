@@ -4,7 +4,8 @@ import { cvFile } from "../../data/profile";
 
 const habits = [
   ["Talk to the people who will use it", "I ask users and clients what they need and explain choices in plain terms."],
-  ["Design in the real product", "I work out layout and flow directly in React and Angular, so what I design can be built."],
+  ["Design what can be built", "I sketch in Figma and work out the details in React and Angular."],
+  ["Watch, then improve", "I watch people use a screen and change what gets in their way."],
   ["Make it work for everyone", "I build to WCAG 2.1 AA, in more than one language, for phones and large screens."],
 ];
 

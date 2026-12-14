@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { FaGithub, FaLinkedin, FaInstagram, FaEnvelope } from "react-icons/fa";
-import { FaX } from "react-icons/fa6";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -15,17 +14,9 @@ export default function Contact() {
       url: "https://github.com/mugisha19",
       icon: <FaGithub size={20} />,
     },
-    x: {
-      url: "https://x.com/habiya_adolphe",
-      icon: <FaX size={20} />,
-    },
     linkedin: {
       url: "https://www.linkedin.com/in/habiyaremye-adolphe-1968792aa/",
       icon: <FaLinkedin size={20} />,
-    },
-    instagram: {
-      url: "https://www.instagram.com/smurkk.durkio/",
-      icon: <FaInstagram size={20} />,
     },
     gmail: {
       url: "mailto:habiyaadolphe19@gmail.com",
@@ -435,7 +426,7 @@ export default function Contact() {
               {/* Social Links */}
               <div className="pt-8 border-t border-gray-300 dark:border-slate-700">
                 <h4 className="font-medium text-gray-900 dark:text-white mb-4">
-                  Follow me
+                  Find me online
                 </h4>
                 <div className="flex gap-4">
                   {Object.keys(socialLinks).map((platform, index) => (
