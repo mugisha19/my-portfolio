@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative h-screen flex flex-col md:flex-row items-center justify-center gap-8 bg-gray-50 dark:bg-slate-900 text-gray-900 dark:text-white px-8 sm:px-16 md:px-24 lg:px-56 overflow-hidden"
+      className="relative min-h-screen pt-28 pb-24 md:py-24 flex flex-col md:flex-row items-center justify-center gap-8 bg-gray-50 dark:bg-slate-900 text-gray-900 dark:text-white px-8 sm:px-16 md:px-24 lg:px-56 overflow-hidden"
     >
       {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
@@ -88,7 +88,7 @@ export default function Hero() {
           transition={{ delay: 0.2, duration: 0.6 }}
         >
           <span className="inline-block px-4 py-2 rounded-full bg-white/80 dark:bg-slate-800/60 backdrop-blur-sm border border-gray-300/50 dark:border-slate-700/50 text-gray-700 dark:text-slate-300 text-sm font-medium mb-6">
-            Welcome to my portfolio
+            Full-stack development and interface design
           </span>
         </motion.div>
 
@@ -111,8 +111,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4, duration: 0.6 }}
         >
-          Full Stack Developer passionate about creating exceptional digital
-          experiences with modern technologies.
+          Full-stack developer in Kigali. I design and build clear portals,
+          dashboards and workflows for public institutions and businesses.
         </motion.p>
 
         <motion.div
@@ -135,7 +135,7 @@ export default function Hero() {
             whileHover={{ scale: 1.02, y: -2 }}
             whileTap={{ scale: 0.98 }}
           >
-            View Projects
+            View my work
           </motion.a>
         </motion.div>
       </motion.div>

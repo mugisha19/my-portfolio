@@ -5,11 +5,10 @@ function Footer() {
 
   const quickLinks = [
     { name: "About", href: "#about" },
-    { name: "Skills", href: "#skills" },
-    { name: "Projects", href: "#projects" },
-    { name: "Certifications", href: "#certifications" },
-    { name: "Education", href: "#education" },
+    { name: "Work", href: "#projects" },
     { name: "Experience", href: "#experiences" },
+    { name: "Skills", href: "#skills" },
+    { name: "Education", href: "#education" },
     { name: "Contact", href: "#contact" },
   ];
 
@@ -44,12 +43,11 @@ function Footer() {
   ];
 
   const services = [
-    "Web Development",
-    "Mobile Apps",
-    "UI/UX Design",
+    "Web applications",
+    "Portals and dashboards",
+    "Interface design",
     "Backend APIs",
-    "Database Design",
-    "Code Review",
+    "Database design",
   ];
 
   return (
@@ -75,9 +73,8 @@ function Footer() {
                   HABIYAREMYE Adolphe
                 </h3>
                 <p className="text-gray-600 dark:text-slate-400 leading-relaxed text-sm">
-                  Full-stack developer passionate about creating exceptional
-                  digital experiences. Specialized in modern web technologies
-                  and user-centered design.
+                  Full-stack developer who designs and builds clear web systems
+                  in Kigali, Rwanda.
                 </p>
               </div>
 
@@ -220,7 +217,7 @@ function Footer() {
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
                   <span className="text-gray-600 dark:text-slate-400">
-                    Available for work
+                    Open to new roles
                   </span>
                 </div>
               </div>

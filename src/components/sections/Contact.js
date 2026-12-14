@@ -253,6 +253,7 @@ export default function Contact() {
                           : "border-gray-300 dark:border-slate-600"
                       }`}
                       placeholder="Full Name"
+                    aria-label="Full Name"
                     />
                   </div>
 
@@ -271,6 +272,7 @@ export default function Contact() {
                           : "border-gray-300 dark:border-slate-600"
                       }`}
                       placeholder="Email Address"
+                    aria-label="Email Address"
                     />
                   </div>
                 </div>
@@ -290,6 +292,7 @@ export default function Contact() {
                         : "border-gray-300 dark:border-slate-600"
                     }`}
                     placeholder="Subject"
+                    aria-label="Subject"
                   />
                 </div>
 
@@ -308,6 +311,7 @@ export default function Contact() {
                         : "border-gray-300 dark:border-slate-600"
                     }`}
                     placeholder="Tell me about your project..."
+                    aria-label="Message"
                   />
                 </div>
 

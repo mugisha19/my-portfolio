@@ -7,14 +7,14 @@
     <meta name="theme-color" content="#1e293b" />
     <meta
       name="description"
-      content="Portfolio of Adolphe HABIYAREMYE — Full Stack Developer based in Kigali, Rwanda. Specializing in React, Node.js, Python, Java, and modern web technologies."
+      content="Portfolio of Adolphe HABIYAREMYE, a full-stack developer in Kigali, Rwanda, who designs and builds portals, dashboards and workflows."
     />
     <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="HABIYAREMYE Adolphe | Full-Stack Developer" />
     <meta
       property="og:description"
-      content="Full Stack Developer based in Kigali, Rwanda. Crafting exceptional digital experiences with React, Node.js, Python, and Java."
+      content="Full-stack developer in Kigali, Rwanda. I design and build clear portals, dashboards and workflows."
     />
     <meta property="og:url" content="https://habiyaremyeadolphe.netlify.app/" />
     <meta property="og:image" content="%PUBLIC_URL%/logo512.png" />
@@ -24,7 +24,7 @@
     <meta name="twitter:title" content="HABIYAREMYE Adolphe | Full-Stack Developer" />
     <meta
       name="twitter:description"
-      content="Full Stack Developer based in Kigali, Rwanda. Crafting exceptional digital experiences with React, Node.js, Python, and Java."
+      content="Full-stack developer in Kigali, Rwanda. I design and build clear portals, dashboards and workflows."
     />
     <meta name="twitter:image" content="%PUBLIC_URL%/logo512.png" />
 
@@ -43,6 +43,12 @@
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
+    <!-- Static copy so Netlify detects the form at build time -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="name" /><input name="email" type="email" />
+      <input name="subject" /><textarea name="message"></textarea>
+      <input name="bot-field" />
+    </form>
     <div id="root"></div>
   </body>
 </html>

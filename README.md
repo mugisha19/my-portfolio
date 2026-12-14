@@ -13,8 +13,7 @@ A modern, responsive personal portfolio website built with **React**, **Tailwind
 - **Smooth Animations** — Powered by Framer Motion with scroll-triggered entrances
 - **Dynamic Navigation** — Scroll spy highlights active section, smooth scrolling
 - **Contact Form** — Integrated with Netlify Forms for real email delivery
-- **Project Showcase** — Filterable project gallery with category tags
-- **Certifications** — Dedicated section for courses and professional certifications
+- **Case Studies** — The problem, my role, interface decisions and outcome
 - **Downloadable CV** — Resume available for direct download
 - **SEO Optimized** — Open Graph meta tags, proper title/description, semantic HTML
 
@@ -39,19 +38,18 @@ A modern, responsive personal portfolio website built with **React**, **Tailwind
 ```
 my-portfolio/
 ├── public/
-│   ├── projects/              # Project screenshot images
-│   ├── HABIYAREMYE Adolphe Resume.pdf
+│   ├── HABIYAREMYE-Adolphe-CV.pdf
 │   └── index.html             # SEO meta tags, OG tags, fonts
 ├── src/
-│   ├── api/
-│   │   └── portfolioAPI.js    # Project data
+│   ├── data/
+│   │   └── profile.js         # Case studies, jobs, skills, certificates
 │   ├── assets/
 │   │   └── profile.jpg        # Profile photo
 │   ├── components/
 │   │   ├── animations/        # FadeInSection, ParticleBackground, TypewriterText
 │   │   ├── layout/            # Navbar, Footer
-│   │   ├── sections/          # Hero, About, Skills, Projects, Certifications,
-│   │   │                      # Education, Experience, Contact
+│   │   ├── sections/          # Hero, About, Projects, Experience, Skills,
+│   │   │                      # Education, Contact
 │   │   ├── ui/                # Button, Card, Modal
 │   │   └── ThemeToggle.js
 │   ├── hooks/
@@ -74,13 +72,12 @@ my-portfolio/
 | # | Section | Description |
 |---|---|---|
 | 1 | **Hero** | Full-screen intro with profile image, gradient text, CTA buttons |
-| 2 | **About** | Bio, focus areas, stats, tech stack, download CV |
-| 3 | **Skills** | Frontend, Backend, Database & Tools with animated progress bars |
-| 4 | **Projects** | 9 projects with category filtering, live/GitHub links |
-| 5 | **Certifications** | Professional courses and certifications |
-| 6 | **Education** | Academic background with achievements and skills |
-| 7 | **Experience** | Professional work history |
-| 8 | **Contact** | Netlify-powered form, email, phone, location, social links |
+| 2 | **About** | Bio, how I work, CV link |
+| 3 | **Work** | Three case studies and other projects |
+| 4 | **Experience** | Work history |
+| 5 | **Skills** | Grouped skills |
+| 6 | **Education** | Degree, diploma and certificates |
+| 7 | **Contact** | Netlify-powered form, email, phone, location, social links |
 
 ---
 

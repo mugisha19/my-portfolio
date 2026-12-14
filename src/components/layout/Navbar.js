@@ -14,11 +14,10 @@ export default function Navbar() {
       const sections = [
         "hero",
         "about",
-        "skills",
         "projects",
-        "certifications",
-        "education",
         "experiences",
+        "skills",
+        "education",
         "contact",
       ];
       let currentSection = "hero";
@@ -46,11 +45,10 @@ export default function Navbar() {
   const navItems = [
     { id: "hero", label: "Home" },
     { id: "about", label: "About" },
-    { id: "skills", label: "Skills" },
-    { id: "projects", label: "Projects" },
-    { id: "certifications", label: "Certs" },
-    { id: "education", label: "Education" },
+    { id: "projects", label: "Work" },
     { id: "experiences", label: "Experience" },
+    { id: "skills", label: "Skills" },
+    { id: "education", label: "Education" },
     { id: "contact", label: "Contact" },
   ];
 
